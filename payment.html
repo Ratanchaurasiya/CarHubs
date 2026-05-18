@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | CarHubs</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="payment.css">
+</head>
+<body>
+    <header id="header-placeholder"></header>
+
+    <main class="container section-padding payment-main">
+        <h1 class="payment-title">Secure <span class="text-gradient">Checkout</span></h1>
+
+        <div class="checkout-grid">
+            
+            <div>
+                <h3 class="checkout-subtitle">Shipping Details</h3>
+                <form>
+                    <div class="checkout-form-grid">
+                        <div class="form-group">
+                            <label>First Name</label>
+                            <input type="text" placeholder="Enter your First Name">
+                        </div>
+                        <div class="form-group">
+                            <label>Last Name</label>
+                            <input type="text" placeholder="Enter your Last Name">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Address</label>
+                        <input type="text" placeholder="Enter your address">
+                    </div>
+                    <div class="checkout-form-grid">
+                        <div class="form-group">
+                            <label>City</label>
+                            <input type="text" placeholder="Enter your city">
+                        </div>
+                        <div class="form-group">
+                            <label>Postal Code</label>
+                            <input type="text" placeholder="Enter your postal code">
+                        </div>
+                    </div>
+                </form>
+            </div>
+
+    
+            <div>
+                <h3 class="checkout-subtitle">Payment Method</h3>
+                <div class="payment-methods-selector">
+                    <label class="payment-method-label">
+                        <input type="radio" name="payment-method" value="card" checked onchange="togglePayment()">
+                        <span class="method-name"><span class="card-icon">💳</span> Credit Card</span>
+                    </label>
+                    <label class="payment-method-label">
+                        <input type="radio" name="payment-method" value="upi" onchange="togglePayment()">
+                        <span class="method-name"><span class="card-icon">📱</span> UPI / QR Code</span>
+                    </label>
+                </div>
+
+                <div id="card-payment" class="payment-card">
+                    <div class="form-group">
+                        <label>Card Number</label>
+                        <input type="text" placeholder="**** **** **** 1234">
+                    </div>
+                    <div class="checkout-form-grid">
+                        <div class="form-group">
+                            <label>Expiry Date</label>
+                            <input type="text" placeholder="MM/YY">
+                        </div>
+                        <div class="form-group">
+                            <label>CVV</label>
+                            <input type="password" placeholder="***">
+                        </div>
+                    </div>
+                </div>
+
+                <div id="upi-payment" class="payment-card" style="display: none;">
+                    <div class="qr-payment-container">
+                        <img src="QR.jpeg" alt="Scan to Pay via UPI" class="qr-code-img">
+                        <p class="qr-instruction">Scan with any UPI App (GPay, PhonePe, Paytm, etc.)</p>
+                    </div>
+                </div>
+               <a href="#" onclick="completePurchase(event)" class="btn btn-primary purchase-btn">Complete Purchase</a>
+                <p class="secure-text">🔒 Your transaction is secure and encrypted.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer id="footer-placeholder"></footer>
+
+    <script src="main.js"></script>
+    <script>
+        function togglePayment() {
+            const cardPayment = document.getElementById('card-payment');
+            const upiPayment = document.getElementById('upi-payment');
+            const selectedMethod = document.querySelector('input[name="payment-method"]:checked').value;
+            
+            if (selectedMethod === 'card') {
+                cardPayment.style.display = 'block';
+                upiPayment.style.display = 'none';
+            } else {
+                cardPayment.style.display = 'none';
+                upiPayment.style.display = 'block';
+            }
+        }
+
+        function completePurchase(event) {
+            event.preventDefault();
+            alert("WE WILL CONTACT YOU SOON FOR DELIVERY OF YOUR CAR ITEMS");
+            window.location.href = "index.html";
+        }
+    </script>
+</body>
+</html>

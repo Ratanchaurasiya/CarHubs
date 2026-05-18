@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CarHubs | Premium Car Dealership</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header id="header-placeholder">
+        <nav class="container nav-container">
+            <div class="logo">
+                <a href="index.html">CAR<span class="text-gradient">HUBS</span></a>
+            </div>
+            
+            <!-- Mobile Hamburger Menu -->
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html"><h4>Home</h4></a></li>
+                <li><a href="categories.html"><h4>Categories</h4></a></li>
+                <li><a href="product.html"><h4>Products</h4></a></li>
+                <li><a href="about.html"><h4>About</h4></a></li>
+                <li><a href="contact.html"><h4>Contact</h4></a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="cart.html" class="cart-icon">🛒<span id="cart-count" class="cart-badge">0</span></a>
+                <a href="login.html" class="btn btn-outline">Login</a>
+                <a href="register.html" class="btn btn-primary">Join</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+    
+        <section class="slider-container">
+            <div class="slide active slide-1">
+                <div class="container slide-content animate-fade-in">
+                    <h1 class="text-gradient">Drive Your <br>Dream Today</h1>
+                    <p>Experience the ultimate luxury and performance with our exclusive collection of world-class vehicles.</p>
+                    <div class="hero-btns">
+                        <a href="categories.html" class="btn btn-primary">Explore Collection</a>
+                        <a href="about.html" class="btn btn-outline">Our Story</a>
+                    </div>
+                </div>
+            </div>
+            <div class="slide slide-2">
+                <div class="container slide-content">
+                    <h1>Performance <br>Redefined</h1>
+                    <p>Unleash the power of engineering excellence with our curated selection of sports cars.</p>
+                    <a href="categories.html" class="btn btn-primary">View Sports Cars</a>
+                </div>
+            </div>
+            <div class="slide slide-3">
+                <div class="container slide-content">
+                    <h1>Future of <br>Electric</h1>
+                    <p>Join the revolution with the most advanced electric vehicles on the market.</p>
+                    <a href="categories.html" class="btn btn-primary">Go Electric</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-padding container">
+            <h2 class="section-title">Browse by <span class="text-gradient">Category</span></h2>
+            <div class="featured-grid">
+                <div class="glass-card category-preview-card">
+                    <h3 class="card-title">SUVs</h3>
+                    <p class="card-text">Versatile, powerful, and ready for any adventure.</p>
+                    <a href="product.html?cat=suv" class="btn btn-outline">View All</a>
+                </div>
+                <div class="glass-card category-preview-card">
+                    <h3 class="card-title">Sports</h3>
+                    <p class="card-text">Pure adrenaline and precision handling.</p>
+                    <a href="product.html?cat=sports" class="btn btn-outline">View All</a>
+                </div>
+                <div class="glass-card category-preview-card">
+                    <h3 class="card-title">Luxury</h3>
+                    <p class="card-text">Unmatched comfort and sophisticated design.</p>
+                    <a href="product.html?cat=luxury" class="btn btn-outline">View All</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer-placeholder"></footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+.auth-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(circle at top right, rgba(59, 130, 246, 0.1), transparent),
+                radial-gradient(circle at bottom left, rgba(6, 182, 212, 0.1), transparent);
+}
+.auth-card {
+    width: 100%;
+    max-width: 500px;
+    padding: 3rem;
+}

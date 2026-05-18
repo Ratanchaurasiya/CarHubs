@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <section id="home" class="slider-container">
+<div class="slide active">
+    <img class="slide-img" src="image1.jpg" alt="Supercar">
+    <div class="hero-content">
+        <h1>Discover Our Elite Fleet</h1>
+        <h4>Experience peak performance, safety, and premium luxury engineering.</h4>
+        <a href="#showcase" class="btn">Browse Showroom</a>
+    </div>
+</div>
+<div class="slide">
+    <img class="slide-img" src="image2.jpg" alt="Electric Car">
+    <div class="hero-content">
+        <h1>Next-Gen Electric Performance</h1>
+        <h4>Experience instant torque and zero emissions with our handpicked luxury EV lineup.</h4>
+        <a href="#showcase" class="btn">View Electric Fleet</a>
+    </div>
+</div>
+<div class="slide">
+    <img class="slide-img" src="image3.jpg" alt="Classic Car">
+    <div class="hero-content">
+        <h1>All-Terrain Luxury SUVs</h1>
+        <h4>Uncompromising space, high ground clearance, and all-wheel drive stability for weekend escapes.</h4>
+        <a href="#showcase" class="btn">Explore Classics</a>
+    </div>
+
+    
+</div>
+        <button class="slider-btn prev-btn" onclick="changeSlide(-1)">&#10094;</button>
+        <button class="slider-btn next-btn" onclick="changeSlide(1)">&#10095;</button>
+
+        <div class="dots-container">
+            <span class="dot active" onclick="setSlide(0)"></span>
+            <span class="dot" onclick="setSlide(1)"></span>
+            <span class="dot" onclick="setSlide(2)"></span>
+        </div>
+    </section>
+</body>
+</html>
