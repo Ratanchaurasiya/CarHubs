@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | CarHubs</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="product.css">
+</head>
+<body>
+    <header id="header-placeholder"></header>
+
+    <main class="container section-padding product-main">
+        <div class="filter-bar">
+            <h1>Our <span class="text-gradient">Vehicles</span></h1>
+            <div class="sort-container">
+                <select class="sort-select">
+                    <option>Sort By: Popularity</option>
+                    <option>Price: Low to High</option>
+                    <option>Price: High to Low</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="product-grid">
+        
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="image1.jpg" alt="Car">
+                </div>
+                <div class="product-info">
+                    <h3>Audi R8 V10</h3>
+                    <p class="product-cat">Sports | Petrol</p>
+                    <div class="product-price">₹2.70 Cr</div>
+                    <div class="product-actions">
+                        <a href="productdetails.html" class="btn btn-outline product-details-btn">Details</a>
+                        <button class="btn btn-primary" onclick="addToCart({name: 'Audi R8 V10', price: 27000000, image: 'image1.jpg', category: 'Sports'})">Add</button>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="image2.jpg" alt="Car">
+                </div>
+                <div class="product-info">
+                    <h3>BMW M4 Competition</h3>
+                    <p class="product-cat">Sports | Petrol</p>
+                    <div class="product-price">₹1.50 Cr</div>
+                    <div class="product-actions">
+                        <a href="productdetails.html" class="btn btn-outline product-details-btn">Details</a>
+                        <button class="btn btn-primary" onclick="addToCart({name: 'BMW M4 Competition', price: 15000000, image: 'image2.jpg', category: 'Sports'})">Add</button>
+                    </div>
+                </div>
+            </div>
+    
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="image3.jpg" alt="Car">
+                </div>
+                <div class="product-info">
+                    <h3>Tesla Model S Plaid</h3>
+                    <p class="product-cat">Electric | EV</p>
+                    <div class="product-price">₹1.20 Cr</div>
+                    <div class="product-actions">
+                        <a href="productdetails.html" class="btn btn-outline product-details-btn">Details</a>
+                        <button class="btn btn-primary" onclick="addToCart({name: 'Tesla Model S Plaid', price: 12000000, image: 'image3.jpg', category: 'Electric'})">Add</button>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="image4.jpg" alt="Car">
+                </div>
+                <div class="product-info">
+                    <h3>Mercedes G-Wagon</h3>
+                    <p class="product-cat">SUV | Petrol</p>
+                    <div class="product-price">₹3.50 Cr</div>
+                    <div class="product-actions">
+                        <a href="productdetails.html" class="btn btn-outline product-details-btn">Details</a>
+                        <button class="btn btn-primary" onclick="addToCart({name: 'Mercedes G-Wagon', price: 35000000, image: 'image4.jpg', category: 'SUV'})">Add</button>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="image4.jpg" alt="Car">
+                </div>
+                <div class="product-info">
+                    <h3>Mercedes G-Wagon</h3>
+                    <p class="product-cat">SUV | Petrol</p>
+                    <div class="product-price">₹3.50 Cr</div>
+                    <div class="product-actions">
+                        <a href="productdetails.html" class="btn btn-outline product-details-btn">Details</a>
+                        <button class="btn btn-primary" onclick="addToCart({name: 'Mercedes G-Wagon', price: 35000000, image: 'image4.jpg', category: 'SUV'})">Add</button>
+                    </div>
+                </div>
+            </div>
+    
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="image5.jpg" alt="Car">
+                </div>
+                <div class="product-info">
+                    <h3>Lamborghini Aventador</h3>
+                    <p class="product-cat">Sports | Petrol</p>
+                    <div class="product-price">₹6.00 Cr</div>
+                    <div class="product-actions">
+                        <a href="productdetails.html" class="btn btn-outline product-details-btn">Details</a>
+                        <button class="btn btn-primary" onclick="addToCart({name: 'Lamborghini Aventador', price: 60000000, image: 'image5.jpg', category: 'Sports'})">Add</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="image6.jpg" alt="Car">
+                </div>
+                <div class="product-info">
+                    <h3>Porsche 911 GT3</h3>
+                    <p class="product-cat">Sports | Petrol</p>
+                    <div class="product-price">₹3.20 Cr</div>
+                    <div class="product-actions">
+                        <a href="productdetails.html" class="btn btn-outline product-details-btn">Details</a>
+                        <button class="btn btn-primary" onclick="addToCart({name: 'Porsche 911 GT3', price: 32000000, image: 'image6.jpg', category: 'Sports'})">Add</button>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="image7.jpg" alt="Car">
+                </div>
+                <div class="product-info">
+                    <h3>Ferrari SF90 Stradale</h3>
+                    <p class="product-cat">Sports | Hybrid</p>
+                    <div class="product-price">₹9.00 Cr</div>
+                    <div class="product-actions">
+                        <a href="productdetails.html" class="btn btn-outline product-details-btn">Details</a>
+                        <button class="btn btn-primary" onclick="addToCart({name: 'Ferrari SF90 Stradale', price: 90000000, image: 'image7.jpg', category: 'Sports'})">Add</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="image8.jpg" alt="Car">
+                </div>
+                <div class="product-info">
+                    <h3>McLaren 720S</h3>
+                    <p class="product-cat">Sports | Petrol</p>
+                    <div class="product-price">₹5.00 Cr</div>
+                    <div class="product-actions">
+                        <a href="productdetails.html" class="btn btn-outline product-details-btn">Details</a>
+                        <button class="btn btn-primary" onclick="addToCart({name: 'McLaren 720S', price: 50000000, image: 'image8.jpg', category: 'Sports'})">Add</button>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="image9.jpg" alt="Car">
+                </div>
+                <div class="product-info">
+                    <h3>Aston Martin Vantage</h3>
+                    <p class="product-cat">Sports | Petrol</p>
+                    <div class="product-price">₹2.50 Cr</div>
+                    <div class="product-actions">
+                        <a href="productdetails.html" class="btn btn-outline product-details-btn">Details</a>
+                        <button class="btn btn-primary" onclick="addToCart({name: 'Aston Martin Vantage', price: 25000000, image: 'image9.jpg', category: 'Sports'})">Add</button>
+                    </div>
+                </div>
+            </div>
+    
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="image10.jpg" alt="Car">
+                </div>
+                <div class="product-info">
+                    <h3>Rolls Royce Ghost</h3>
+                    <p class="product-cat">Luxury | Petrol</p>
+                    <div class="product-price">₹4.50 Cr</div>
+                    <div class="product-actions">
+                        <a href="productdetails.html" class="btn btn-outline product-details-btn">Details</a>
+                        <button class="btn btn-primary" onclick="addToCart({name: 'Rolls Royce Ghost', price: 45000000, image: 'image10.jpg', category: 'Luxury'})">Add</button>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="image11.jpg" alt="Car">
+                </div>
+                <div class="product-info">
+                    <h3>Bentley Continental GT</h3>
+                    <p class="product-cat">Luxury | Petrol</p>
+                    <div class="product-price">₹3.80 Cr</div>
+                    <div class="product-actions">
+                        <a href="productdetails.html" class="btn btn-outline product-details-btn">Details</a>
+                        <button class="btn btn-primary" onclick="addToCart({name: 'Bentley Continental GT', price: 38000000, image: 'image11.jpg', category: 'Luxury'})">Add</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="image12.jpg" alt="Car">
+                </div>
+                <div class="product-info">
+                    <h3>DC Avanti</h3>
+                    <p class="product-cat">SUV | Petrol</p>
+                    <div class="product-price">₹40 lakh</div>
+                    <div class="product-actions">
+                        <a href="productdetails.html" class="btn btn-outline product-details-btn">Details</a>
+                        <button class="btn btn-primary" onclick="addToCart({name: 'DC Avanti', price: 4000000, image: 'image12.jpg', category: 'SUV'})">Add</button>
+                    </div>
+                </div>
+            </div>
+            
+
+            
+        </div>
+    <div class="load-more-container">
+    <button id="load-more-btn" class="btn btn-outline">
+        Load More Cars
+    </button>
+</div>
+
+
+
+    <script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const params = new URLSearchParams(window.location.search);
+        const cat = params.get('cat');
+        if (cat) {
+            document.querySelectorAll('.product-card').forEach(card => {
+                const catText = card.querySelector('.product-cat')?.textContent?.toLowerCase() || '';
+                if (!catText.includes(cat.toLowerCase())) {
+                    card.style.display = 'none';
+                }
+            });
+        }
+    });
+
+
+
+
+
+document.addEventListener('DOMContentLoaded', () => {
+    const params = new URLSearchParams(window.location.search);
+    const cat = params.get('cat');
+
+    if (cat) {
+        document.querySelectorAll('.product-card').forEach(card => {
+            const catText = card.querySelector('.product-cat')?.textContent?.toLowerCase() || '';
+
+            if (!catText.includes(cat.toLowerCase())) {
+                card.style.display = 'none';
+            }
+        });
+    }
+
+    const products = document.querySelectorAll('.product-grid .product-card');
+    const loadMoreBtn = document.getElementById('load-more-btn');
+
+    let visibleProducts = 6;
+
+    products.forEach((product, index) => {
+        if(index >= visibleProducts){
+            product.classList.add('hidden-product');
+        }
+    });
+
+    loadMoreBtn.addEventListener('click', () => {
+
+        let hiddenProducts = document.querySelectorAll('.hidden-product');
+
+        for(let i = 0; i < 3; i++){
+
+            if(hiddenProducts[i]){
+                hiddenProducts[i].classList.remove('hidden-product');
+                hiddenProducts[i].classList.add('show-product');
+            }
+
+        }
+
+        hiddenProducts = document.querySelectorAll('.hidden-product');
+
+        if(hiddenProducts.length === 0){
+            loadMoreBtn.style.display = 'none';
+        }
+
+    });
+
+});
+
+
+
+
+    
+
+    
+
+
+
+
+
+
+
+
+
+
+// --- SORT CONTAINER LOGIC ---
+document.addEventListener('DOMContentLoaded', function() {
+    const sortSelect = document.querySelector('.sort-select');
+    if (sortSelect) {
+        sortSelect.addEventListener('change', function() {
+            sortProducts(this.value);
+        });
+    }
+    function sortProducts(sortValue) {
+        const grid = document.querySelector('.product-grid');
+        if (!grid) return;
+        const cards = Array.from(grid.querySelectorAll('.product-card'));
+        let sortedCards = cards;
+        if (sortValue.includes('Low to High')) {
+            sortedCards = cards.slice().sort((a, b) => getPrice(a) - getPrice(b));
+        } else if (sortValue.includes('High to Low')) {
+            sortedCards = cards.slice().sort((a, b) => getPrice(b) - getPrice(a));
+        }
+        cards.forEach(card => grid.removeChild(card));
+        sortedCards.forEach(card => grid.appendChild(card));
+    }
+    function getPrice(card) {
+        const priceDiv = card.querySelector('.product-price');
+        if (!priceDiv) return 0;
+        let priceText = priceDiv.textContent.replace(/[^\d.]/g, '');
+        if (priceDiv.textContent.includes('Cr')) {
+            return parseFloat(priceText) * 10000000;
+        } else if (priceDiv.textContent.includes('Lakh') || priceDiv.textContent.includes('lakh')) {
+            return parseFloat(priceText) * 100000;
+        }
+        return parseFloat(priceText) || 0;
+    }
+});
+</script>
+        
+        <section class="faq-section animate-fade-in" style="animation-delay: 0.6s">
+            <h2 class="section-title">Frequently Asked <span class="text-gradient">Questions</span></h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What is the delivery time for a custom-ordered vehicle?</h3>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Typically, a custom-ordered luxury vehicle takes between 4 to 6 months for delivery, depending on the level of personalization and current production schedules.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Do you offer financing options for luxury cars?</h3>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, we partner with premium financial institutions to offer tailored financing solutions with competitive interest rates for our clients.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Is there a warranty included with the purchase?</h3>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Every vehicle comes with a comprehensive 3-year manufacturer warranty, which can be extended up to 5 years through our CarHubs Protection Plan.</p>
+                    </div>
+                </div>
+                
+    
+                <div class="faq-item hidden">
+                    <div class="faq-question">
+                        <h3>Can I trade in my current vehicle?</h3>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutely. We provide professional appraisal services for all luxury and sports car trade-ins to ensure you get the best value towards your new purchase.</p>
+                    </div>
+                </div>
+                <div class="faq-item hidden">
+                    <div class="faq-question">
+                        <h3>Do you provide international shipping?</h3>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, we have a dedicated logistics team that handles secure international shipping, including all necessary customs documentation and enclosed transport.</p>
+                    </div>
+                </div>
+                <div class="faq-item hidden">
+                    <div class="faq-question">
+                        <h3>What maintenance services do you offer?</h3>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We have a state-of-the-art service center staffed by certified technicians specializing in high-performance and luxury vehicle maintenance.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="faq-actions">
+                <button id="load-more-faq" class="btn btn-outline">Load More Questions</button>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer-placeholder"></footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

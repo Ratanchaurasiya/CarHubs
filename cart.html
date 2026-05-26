@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart | CarHubs</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="cart.css">
+</head>
+<body>
+    <header id="header-placeholder"></header>
+
+    <main class="container section-padding cart-main">
+        <h1 class="cart-title">Shopping <span class="text-gradient">Cart</span></h1>
+        
+        <div class="cart-grid">
+            
+            <div id="cart-items-container">
+                
+                <p class="empty-cart-msg">Your cart is empty.</p>
+            </div>
+
+            <div class="summary-card">
+                <h2 class="summary-title">Order Summary</h2>
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span id="cart-subtotal">₹0</span>
+                </div>
+                <div class="summary-row">
+                    <span>Delivery</span>
+                    <span id="cart-delivery">₹0</span>
+                </div>
+                <div class="summary-row summary-total">
+                    <span>Total</span>
+                    <span class="text-gradient" id="cart-total">₹0</span>
+                </div>
+                <a href="payment.html" class="btn btn-primary checkout-btn">Proceed to Checkout</a>
+            </div>
+        </div>
+    </main>
+
+    <footer id="footer-placeholder"></footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
